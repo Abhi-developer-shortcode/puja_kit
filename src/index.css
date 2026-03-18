@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background-light font-sans text-slate-900 dark:bg-background-dark dark:text-slate-100 pattern-om;
+  }
+}
+
+@layer utilities {
+  .spiritual-gradient {
+    background: linear-gradient(135deg, #fdf8f0 0%, #fff2e0 100%);
+  }
+
+  .ornate-border {
+    border: 3px double #d4af37;
+  }
+
+  .pattern-om {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 10c-5 0-9 4-9 9s4 9 9 9 9-4 9-9-4-9-9-9z' fill='%23ff9933' fill-opacity='0.03'/%3E%3C/svg%3E");
+  }
+
+  .divine-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 2rem 0;
+  }
+
+  .bhakti-shadow {
+    box-shadow: 0 10px 30px -5px rgba(128, 0, 0, 0.1);
+  }
+
+  /* Keep font-variation settings stable for Material Symbols */
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
+

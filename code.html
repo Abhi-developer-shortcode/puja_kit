@@ -1,0 +1,422 @@
+<html><head><meta charset="utf-8"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#ff9933", // Saffron
+          "background-light": "#fdf8f0", // Rich Light Beige
+          "background-dark": "#2a1b0c",
+          "accent-maroon": "#800000",
+          "accent-gold": "#d4af37",
+        },
+        fontFamily: {
+          "display": ["Noto Serif"],
+          "sans": ["Noto Sans"]
+        },
+        borderRadius: {"DEFAULT": "0.125rem", "lg": "0.375rem", "xl": "0.75rem", "full": "9999px"},
+      },
+    },
+  }
+</script>
+<style>
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .spiritual-gradient {
+    background: linear-gradient(135deg, #fdf8f0 0%, #fff2e0 100%);
+  }
+  .ornate-border {
+    border: 3px double #d4af37;
+  }
+  .pattern-om {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 10c-5 0-9 4-9 9s4 9 9 9 9-4 9-9-4-9-9-9z' fill='%23ff9933' fill-opacity='0.03'/%3E%3C/svg%3E");
+  }
+  .divine-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 2rem 0;
+  }
+  .bhakti-shadow {
+    box-shadow: 0 10px 30px -5px rgba(128, 0, 0, 0.1);
+  }
+</style>
+</head><body class="bg-background-light dark:bg-background-dark font-sans text-slate-900 dark:text-slate-100 pattern-om">
+<!-- Sticky Navbar -->
+<nav class="sticky top-0 z-50 w-full border-b-2 border-accent-gold/30 bg-background-light/95 backdrop-blur-md dark:bg-background-dark/95">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-4xl">temple_hindu</span>
+<div class="flex flex-col leading-none">
+<h2 class="font-display text-2xl font-black tracking-tight text-accent-maroon dark:text-primary uppercase">Puja Kit</h2>
+<span class="text-[10px] uppercase tracking-[0.2em] font-bold text-accent-gold">Divine Ritual Essentials</span>
+</div>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors text-accent-maroon dark:text-slate-300" href="#">Home</a>
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors text-accent-maroon dark:text-slate-300" href="#categories">Categories</a>
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors text-accent-maroon dark:text-slate-300" href="#pricing">Pricing</a>
+<a class="text-sm font-bold uppercase tracking-widest hover:text-primary transition-colors text-accent-maroon dark:text-slate-300" href="#contact">Contact</a>
+</div>
+<button class="rounded-none border-2 border-accent-maroon bg-accent-maroon px-6 py-2 text-sm font-bold uppercase tracking-widest text-white hover:bg-transparent hover:text-accent-maroon transition-all shadow-md">
+        Buy Now
+      </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="spiritual-gradient dark:bg-none dark:bg-background-dark px-6 py-16 md:py-24 border-b border-accent-gold/20">
+<div class="mx-auto max-w-7xl grid md:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 border-y border-accent-gold/40 py-2">
+<span class="text-accent-gold text-lg">ॐ</span>
+<span class="text-xs font-black uppercase tracking-[0.3em] text-accent-maroon dark:text-primary">Authentic &amp; Pure Rituals</span>
+<span class="text-accent-gold text-lg">ॐ</span>
+</div>
+<h1 class="font-display text-4xl font-black leading-tight text-accent-maroon dark:text-slate-50 md:text-6xl">
+          Complete Puja Saamagri Kit Delivered to <span class="text-primary underline decoration-accent-gold/50">Your Doorstep</span>
+</h1>
+<p class="max-w-xl text-lg text-slate-700 dark:text-slate-300 font-medium italic">
+          Experience divine convenience with our authentic, ready-to-use ritual kits curated for every spiritual occasion. No more running to multiple stores.
+        </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="rounded-none bg-primary px-10 py-4 font-bold uppercase tracking-widest text-white shadow-xl shadow-primary/20 hover:bg-accent-maroon transition-all transform hover:-translate-y-1">
+            Order Now
+          </button>
+<button class="rounded-none border-2 border-accent-gold px-10 py-4 font-bold uppercase tracking-widest text-accent-maroon hover:bg-accent-gold/10 transition-colors">
+            View Details
+          </button>
+</div>
+</div>
+<div class="relative group flex justify-center">
+<div class="absolute -inset-8 bg-accent-gold/10 blur-3xl rounded-full opacity-60"></div>
+<div class="relative h-80 w-80 overflow-hidden rounded-full border-[8px] border-accent-gold shadow-2xl md:h-[480px] md:w-[480px] bhakti-shadow">
+<img alt="Detailed Puja Saamagri Items" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhodsM4HVygC6Kn42keFVDUYqN8oCu5FUfTh6ts_EWfTzea-1VnNslEwPfJ0vOLxpREMzbPYwTlfbwXRCvfqaBh8ihwCqYuND7-F656L2pimG64tmJ9jyIsTOp1D6d1VTEBbQy0dWaECDYPUkJWM_tWfBskRfQbd_ZTBhxpbLYZac1IRNJ5Fh1x0m9Ia66VkcoObJMop-OmaMnEikQekdpyF0_6sm1fpOjKzvys-1_E_ZGPwGtnYDSUIEKbu-spHPgkkz5Z3VtU-gI"/>
+</div>
+<!-- Decorative Kalash icon overlay -->
+<div class="absolute -bottom-4 -right-4 bg-white p-4 rounded-full border-4 border-accent-gold shadow-xl hidden md:block">
+<span class="material-symbols-outlined text-accent-maroon text-4xl">yard</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Categories Section -->
+<section class="px-6 py-20 bg-[#fffdfa] dark:bg-background-dark/50" id="categories">
+<div class="mx-auto max-w-7xl relative">
+<div class="text-center mb-16">
+<span class="text-accent-gold text-2xl mb-2 block">❃</span>
+<h2 class="font-display text-3xl font-bold uppercase tracking-[0.2em] text-accent-maroon">Divine Collection</h2>
+<div class="mx-auto mt-4 h-1 w-24 bg-accent-gold"></div>
+</div>
+<div class="flex items-center justify-between mb-12">
+<button class="flex h-12 w-12 items-center justify-center rounded-full border-2 border-accent-gold bg-white text-accent-gold hover:bg-accent-gold hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<div class="grid flex-1 grid-cols-1 gap-12 sm:grid-cols-3 px-8">
+<!-- Yantra -->
+<div class="flex flex-col items-center text-center group cursor-pointer">
+<div class="mb-6 h-48 w-48 overflow-hidden rounded-full border-[6px] border-accent-gold/20 shadow-lg transition-transform group-hover:scale-105 group-hover:border-accent-gold">
+<img alt="Yantra" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2l2Vy-1Dgu7iTTOP00DrgSOUb3GgBkKNMWJv9mfTgMleMOLmLvcCuMV3IKNjWy5W0tGepUfD4W_ZNiR6ahu5SzjZQBZVgUTzl_4U3ocUoxca2gzmamF50m2W6CQBPiYRAlaPgYIZ2e1j_8Wu5vQvCMPMznpK8wml1B0qyUbk9T3vd4FxAEyr5Dv_bd-ChGOu1DnPqdVU_zRDTHjjda-q2IUIv8w_g5C6SA6eMlJ6vhY00a3jv6wgzlSufJYmM189MLvBemK6y7MSs"/>
+</div>
+<h3 class="text-xl font-bold uppercase tracking-widest text-accent-maroon dark:text-slate-100">Yantra</h3>
+<p class="mt-1 text-slate-500 font-bold text-xs uppercase tracking-tighter italic border-t border-accent-gold/20 pt-2">1 Sacred Object</p>
+</div>
+<!-- Puja Mala -->
+<div class="flex flex-col items-center text-center group cursor-pointer">
+<div class="mb-6 h-48 w-48 overflow-hidden rounded-full border-[6px] border-accent-gold/20 shadow-lg transition-transform group-hover:scale-105 group-hover:border-accent-gold">
+<img alt="Puja Mala" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7maYAzW0nEkTaXkFAx-Bc9VfyUledYTBK3JX6wDc830VnKem6t4AgTuErA3FAGozzsrr5UfMvloIuIU3Uh99p0RgGiNhD02wljMn6A6SftZidsXEOP6yYYj9UGT2bcQZbZYO62_dDCw7DtGSpOblCqVRO49vtCvXmKOpXS2ZxPKhygSiRX0vU81jLF_duBTYDR6VQ-C1eobEfBWqo-iNLKKHPpfIjqjZX6Bq451mUA0m6kvZwTAhh0GG_x3bypa69RUS6Ay8f3iKa"/>
+</div>
+<h3 class="text-xl font-bold uppercase tracking-widest text-accent-maroon dark:text-slate-100">Puja Mala</h3>
+<p class="mt-1 text-slate-500 font-bold text-xs uppercase tracking-tighter italic border-t border-accent-gold/20 pt-2">2 Sacred Beads</p>
+</div>
+<!-- Puja Kits -->
+<div class="flex flex-col items-center text-center group cursor-pointer">
+<div class="mb-6 h-48 w-48 overflow-hidden rounded-full border-[6px] border-accent-gold/20 shadow-lg transition-transform group-hover:scale-105 group-hover:border-accent-gold">
+<img alt="Puja Kits" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYbr1Hr_L31bRs8O4rfhUt-dwDL_vokFmx6AlYY8s3r1MrTdJ1MjfA6Wwhyz5VRckwghLtFOnQ0l58cnDl9wGv2ggWJ3YKGtys5j0B9UqFyrPCE_NxSgsEgK4FKv1U0nPCYqYbXaXNYS-ZaWuQcn6xU7vxxvNj3Xm2KDz77SrxsVoDQsXmycDrCYH3733nAyoVy_k2yPIjOYolXrjBTETxWgc2siSPgMmpkc-0k6wTTB6d8tV_TcJUO-naeHFu9obdx4vhQ_FsOtEK"/>
+</div>
+<h3 class="text-xl font-bold uppercase tracking-widest text-accent-maroon dark:text-slate-100">Puja Kits</h3>
+<p class="mt-1 text-slate-500 font-bold text-xs uppercase tracking-tighter italic border-t border-accent-gold/20 pt-2">3 Complete Kits</p>
+</div>
+</div>
+<button class="flex h-12 w-12 items-center justify-center rounded-full border-2 border-accent-gold bg-white text-accent-gold hover:bg-accent-gold hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Product Showcase -->
+<section class="px-6 py-20 bg-background-light">
+<div class="mx-auto max-w-7xl">
+<div class="flex items-center gap-4 mb-12">
+<div class="h-px flex-1 bg-accent-gold/40"></div>
+<h2 class="font-display text-3xl font-black uppercase tracking-widest text-accent-maroon">Essential Saamagri</h2>
+<div class="h-px flex-1 bg-accent-gold/40"></div>
+</div>
+<div class="grid gap-8 md:grid-cols-3">
+<div class="group overflow-hidden rounded-none ornate-border bg-white transition-all hover:-translate-y-2 bhakti-shadow dark:bg-slate-800">
+<div class="aspect-square overflow-hidden border-b-2 border-accent-gold/30">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Handcrafted traditional brass oil lamp diya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2l2Vy-1Dgu7iTTOP00DrgSOUb3GgBkKNMWJv9mfTgMleMOLmLvcCuMV3IKNjWy5W0tGepUfD4W_ZNiR6ahu5SzjZQBZVgUTzl_4U3ocUoxca2gzmamF50m2W6CQBPiYRAlaPgYIZ2e1j_8Wu5vQvCMPMznpK8wml1B0qyUbk9T3vd4FxAEyr5Dv_bd-ChGOu1DnPqdVU_zRDTHjjda-q2IUIv8w_g5C6SA6eMlJ6vhY00a3jv6wgzlSufJYmM189MLvBemK6y7MSs"/>
+</div>
+<div class="p-6 text-center">
+<h4 class="font-display font-bold text-xl mb-2 text-accent-maroon">Handcrafted Diya</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Traditional heavy brass oil lamp for eternal light.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-none ornate-border bg-white transition-all hover:-translate-y-2 bhakti-shadow dark:bg-slate-800">
+<div class="aspect-square overflow-hidden border-b-2 border-accent-gold/30">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Fragrant sandalwood incense sticks bundle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7maYAzW0nEkTaXkFAx-Bc9VfyUledYTBK3JX6wDc830VnKem6t4AgTuErA3FAGozzsrr5UfMvloIuIU3Uh99p0RgGiNhD02wljMn6A6SftZidsXEOP6yYYj9UGT2bcQZbZYO62_dDCw7DtGSpOblCqVRO49vtCvXmKOpXS2ZxPKhygSiRX0vU81jLF_duBTYDR6VQ-C1eobEfBWqo-iNLKKHPpfIjqjZX6Bq451mUA0m6kvZwTAhh0GG_x3bypa69RUS6Ay8f3iKa"/>
+</div>
+<div class="p-6 text-center">
+<h4 class="font-display font-bold text-xl mb-2 text-accent-maroon">Premium Agarbatti</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Natural sandalwood and floral scented pure incense.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-none ornate-border bg-white transition-all hover:-translate-y-2 bhakti-shadow dark:bg-slate-800">
+<div class="aspect-square overflow-hidden border-b-2 border-accent-gold/30">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Bright red vermilion powder in a bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdOlnFu_16CJ07jLrayTPxkYPwY-x4X6zj8b-SJs-Sekxxue9jn54BwiYlptaHv_uS8u3BGPHsIVGZCem77BiK17wfzRAfNKu5POy2b0GhdlK0AIltQb4q4ts3hNRt2bE7ijN5TtZNmhb4s6M2mTPLctGP-_54CJ6mBUxfKaA422ZXv_Aj7WrnyPgDr9o-SHv32K5F4ePJ4VJENR3846fikMSaC-1WgNRDRghrpK6G4zdDOwnMnkotn4YYmpaTA6hMnj4gtFVxbb3x"/>
+</div>
+<div class="p-6 text-center">
+<h4 class="font-display font-bold text-xl mb-2 text-accent-maroon">Pure Kumkum</h4>
+<p class="text-slate-600 dark:text-slate-400 text-sm">Authentic ritual powder and sacred rice grains.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="bg-[#f5eeda] px-6 py-20 dark:bg-background-dark/80 relative overflow-hidden" id="pricing">
+<!-- Decorative background symbol -->
+<div class="absolute top-10 right-10 opacity-5 pointer-events-none">
+<svg fill="#800000" height="200" viewbox="0 0 100 100" width="200"><path d="M50 0 L60 40 L100 50 L60 60 L50 100 L40 60 L0 50 L40 40 Z"></path></svg>
+</div>
+<div class="mx-auto max-w-7xl relative z-10">
+<div class="mb-16 text-center">
+<h2 class="font-display text-4xl font-black uppercase tracking-widest text-accent-maroon">Select Your Ritual Kit</h2>
+<p class="mt-4 text-slate-700 dark:text-slate-400 italic">Curated with devotion for every spiritual milestone</p>
+<div class="divine-divider mx-auto w-32"></div>
+</div>
+<div class="grid gap-8 md:grid-cols-3">
+<!-- Basic -->
+<div class="rounded-none ornate-border bg-white/80 backdrop-blur-sm p-8 shadow-lg dark:bg-slate-800/50">
+<h3 class="text-sm font-black uppercase tracking-widest text-slate-500">Daily Ritual</h3>
+<div class="my-6 flex items-baseline">
+<span class="text-4xl font-black text-accent-maroon dark:text-white">₹499</span>
+<span class="ml-2 text-slate-500 font-bold">/kit</span>
+</div>
+<ul class="mb-8 space-y-4">
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> 10 Agarbattis</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Kumkum &amp; Akshat</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Cotton Wicks (30pcs)</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-400 line-through decoration-red-400"><span class="material-symbols-outlined text-lg">cancel</span> No Brass Diya</li>
+</ul>
+<button class="w-full rounded-none border-2 border-accent-maroon py-3 font-black uppercase tracking-widest text-accent-maroon hover:bg-accent-maroon hover:text-white transition-all">Order Basic</button>
+</div>
+<!-- Standard -->
+<div class="relative rounded-none border-[4px] border-primary bg-white p-8 shadow-2xl transform md:-translate-y-4 dark:bg-slate-800">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary px-6 py-1 text-[10px] font-black text-white uppercase tracking-[0.3em]">Most Devout</div>
+<h3 class="text-sm font-black uppercase tracking-widest text-primary">Festive Bliss</h3>
+<div class="my-6 flex items-baseline">
+<span class="text-4xl font-black text-accent-maroon dark:text-white">₹1,299</span>
+<span class="ml-2 text-slate-500 font-bold">/kit</span>
+</div>
+<ul class="mb-8 space-y-4">
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> 50 Premium Agarbattis</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Large Kumkum &amp; Akshat</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Brass Diya (Medium)</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Pure Ghee (100g)</li>
+</ul>
+<button class="w-full rounded-none bg-primary py-4 font-black uppercase tracking-widest text-white hover:bg-accent-maroon transition-all shadow-lg shadow-primary/25">Get Standard</button>
+</div>
+<!-- Premium -->
+<div class="rounded-none ornate-border bg-white/80 backdrop-blur-sm p-8 shadow-lg dark:bg-slate-800/50">
+<h3 class="text-sm font-black uppercase tracking-widest text-slate-500">Divine Shagun</h3>
+<div class="my-6 flex items-baseline">
+<span class="text-4xl font-black text-accent-maroon dark:text-white">₹2,499</span>
+<span class="ml-2 text-slate-500 font-bold">/kit</span>
+</div>
+<ul class="mb-8 space-y-4">
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Full 21-item Ritual Set</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Designer Brass Aarti Thali</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Pure Silver Coins</li>
+<li class="flex items-center gap-2 text-sm font-bold text-slate-700"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Personalized Mantra Book</li>
+</ul>
+<button class="w-full rounded-none border-2 border-accent-maroon py-3 font-black uppercase tracking-widest text-accent-maroon hover:bg-accent-maroon hover:text-white transition-all">Go Premium</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="px-6 py-20 bg-background-light">
+<div class="mx-auto max-w-7xl">
+<div class="text-center mb-16">
+<h2 class="font-display text-3xl font-bold uppercase tracking-widest text-accent-maroon">Devotees' Voices</h2>
+<div class="flex justify-center mt-2 text-accent-gold">
+<span>❁</span><span class="mx-2 text-xs font-bold self-center">Experience Bhakti</span><span>❁</span>
+</div>
+</div>
+<div class="grid gap-8 md:grid-cols-3">
+<div class="rounded-none border-t-4 border-accent-gold p-8 bg-white shadow-md dark:bg-slate-800">
+<div class="flex text-accent-gold mb-6">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="italic text-slate-700 dark:text-slate-400 mb-8 font-serif leading-relaxed">"The quality of the brass diya is exceptional. It made our Diwali puja truly special without the stress of last-minute shopping."</p>
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-none border border-accent-gold flex items-center justify-center font-black text-accent-maroon bg-accent-gold/10">RK</div>
+<div>
+<p class="font-black text-sm uppercase tracking-widest text-accent-maroon">Rajesh Kumar</p>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Mumbai, MH</p>
+</div>
+</div>
+</div>
+<div class="rounded-none border-t-4 border-accent-gold p-8 bg-white shadow-md dark:bg-slate-800">
+<div class="flex text-accent-gold mb-6">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+</div>
+<p class="italic text-slate-700 dark:text-slate-400 mb-8 font-serif leading-relaxed">"Everything was packed so beautifully. The sandalwood incense smells absolutely divine. Highly recommend the Festive Bliss kit!"</p>
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-none border border-accent-gold flex items-center justify-center font-black text-accent-maroon bg-accent-gold/10">PS</div>
+<div>
+<p class="font-black text-sm uppercase tracking-widest text-accent-maroon">Priya Sharma</p>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">New Delhi, DL</p>
+</div>
+</div>
+</div>
+<div class="rounded-none border-t-4 border-accent-gold p-8 bg-white shadow-md dark:bg-slate-800">
+<div class="flex text-accent-gold mb-6">
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star</span>
+<span class="material-symbols-outlined text-xl">star_half</span>
+</div>
+<p class="italic text-slate-700 dark:text-slate-400 mb-8 font-serif leading-relaxed">"Very convenient delivery. The items are clearly picked with a lot of care and devotion. Saved me hours of traffic."</p>
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-none border border-accent-gold flex items-center justify-center font-black text-accent-maroon bg-accent-gold/10">AM</div>
+<div>
+<p class="font-black text-sm uppercase tracking-widest text-accent-maroon">Amit Mishra</p>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Bangalore, KA</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-white px-6 py-20 dark:bg-background-dark/30">
+<div class="mx-auto max-w-3xl">
+<div class="text-center mb-12">
+<span class="text-accent-maroon text-2xl font-bold">ॐ</span>
+<h2 class="font-display text-3xl font-bold uppercase tracking-widest text-accent-maroon mt-2">Spiritual Guidance</h2>
+</div>
+<div class="space-y-6">
+<details class="group rounded-none border-l-4 border-accent-gold bg-background-light p-6 dark:bg-slate-800/50 bhakti-shadow">
+<summary class="flex cursor-pointer list-none items-center justify-between font-bold uppercase tracking-widest text-accent-maroon text-sm">
+            What is the typical delivery time?
+            <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-4 text-sm text-slate-700 dark:text-slate-400 font-medium leading-relaxed">We deliver within 2-4 business days in major cities across India. Express delivery (24-hour) is available for selected pin codes to ensure your rituals are never delayed.</p>
+</details>
+<details class="group rounded-none border-l-4 border-accent-gold bg-background-light p-6 dark:bg-slate-800/50 bhakti-shadow">
+<summary class="flex cursor-pointer list-none items-center justify-between font-bold uppercase tracking-widest text-accent-maroon text-sm">
+            Can I customize the items in my kit?
+            <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-4 text-sm text-slate-700 dark:text-slate-400 font-medium leading-relaxed">Yes! For orders above the Standard plan, you can reach out to our WhatsApp support to swap specific items based on your ritual needs and traditional preferences.</p>
+</details>
+<details class="group rounded-none border-l-4 border-accent-gold bg-background-light p-6 dark:bg-slate-800/50 bhakti-shadow">
+<summary class="flex cursor-pointer list-none items-center justify-between font-bold uppercase tracking-widest text-accent-maroon text-sm">
+            Are the items 100% natural and pure?
+            <span class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+</summary>
+<p class="mt-4 text-sm text-slate-700 dark:text-slate-400 font-medium leading-relaxed">Absolutely. We pride ourselves on sourcing chemical-free incense, natural vermilion, and unadulterated ritual items from verified heritage vendors who respect tradition.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="px-6 py-20 bg-background-light">
+<div class="mx-auto max-w-5xl rounded-none border-[6px] border-accent-gold bg-accent-maroon px-8 py-20 text-center text-white shadow-2xl relative overflow-hidden">
+<!-- Background decorative patterns -->
+<div class="absolute inset-0 opacity-10 pointer-events-none pattern-om"></div>
+<div class="absolute -top-10 -right-10 p-4 opacity-10">
+<span class="material-symbols-outlined text-[300px]">temple_hindu</span>
+</div>
+<div class="relative z-10">
+<span class="text-accent-gold text-4xl mb-4 block">ॐ</span>
+<h2 class="font-display text-4xl font-black uppercase tracking-widest mb-6">Make Your Puja Hassle-Free</h2>
+<p class="text-xl opacity-90 mb-12 max-w-2xl mx-auto italic font-serif">Join thousands of families who have simplified their spiritual practices with our curated divine kits.</p>
+<button class="rounded-none bg-primary px-12 py-5 font-black uppercase tracking-[0.2em] text-white shadow-2xl hover:scale-105 transition-transform border-2 border-white/20">
+          Order Your Divine Kit Now
+        </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="border-t-[4px] border-accent-gold bg-accent-maroon text-white py-16 dark:bg-background-dark">
+<div class="mx-auto max-w-7xl px-6">
+<div class="grid gap-12 md:grid-cols-4">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">temple_hindu</span>
+<h2 class="font-display text-2xl font-black uppercase tracking-widest text-primary">Puja Kit</h2>
+</div>
+<p class="text-sm text-slate-300 leading-relaxed font-medium">Bringing tradition, purity, and convenience to every Indian home with curated spiritual essentials and sacred offerings.</p>
+<div class="flex items-center gap-2 text-accent-gold">
+<span class="text-xl">ॐ</span>
+<span class="text-xs font-bold uppercase tracking-widest">Dharmo Rakshati Rakshitah</span>
+</div>
+</div>
+<div>
+<h4 class="mb-6 font-black uppercase tracking-widest text-accent-gold text-sm border-b border-accent-gold/20 pb-2 inline-block">Our Universe</h4>
+<ul class="space-y-4 text-sm font-bold text-slate-300">
+<li><a class="hover:text-primary transition-colors" href="#">The Home Path</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Sacred Process</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Spiritual Subscriptions</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Temple Bulk Orders</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-black uppercase tracking-widest text-accent-gold text-sm border-b border-accent-gold/20 pb-2 inline-block">Niyamas</h4>
+<ul class="space-y-4 text-sm font-bold text-slate-300">
+<li><a class="hover:text-primary transition-colors" href="#">Privacy Dharma</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Delivery Karma</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Terms of Seva</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Refund Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="mb-6 font-black uppercase tracking-widest text-accent-gold text-sm border-b border-accent-gold/20 pb-2 inline-block">Connect</h4>
+<div class="flex gap-4">
+<a class="h-10 w-10 border border-accent-gold/40 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-accent-gold">share</span>
+</a>
+<a class="h-10 w-10 border border-accent-gold/40 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-accent-gold">chat</span>
+</a>
+<a class="h-10 w-10 border border-accent-gold/40 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-accent-gold">camera</span>
+</a>
+</div>
+<p class="mt-6 text-[10px] uppercase font-black tracking-widest text-accent-gold/60">Follow our spiritual journey</p>
+</div>
+</div>
+<div class="mt-16 border-t border-white/10 pt-8 text-center">
+<div class="divine-divider mx-auto w-24 mb-6 opacity-30"></div>
+<p class="text-xs font-bold uppercase tracking-[0.3em] text-slate-400">
+        © 2024 Puja Saamagri Kit. Created with Devotion for the Global Hindu Community.
+      </p>
+</div>
+</div>
+</footer>
+</body></html>
